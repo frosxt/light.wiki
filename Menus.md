@@ -21,6 +21,7 @@ public class ExamplePaginatedMenu extends PagiantedMenu {
                     .setDisplayName("&eSlot: " + i);
                     .setClickAction(event -> event.setCancelled(true));
         }
+    }
 }
 ```
 
