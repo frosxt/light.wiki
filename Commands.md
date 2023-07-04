@@ -3,7 +3,7 @@ light has a built-in abstraction-based command handler. This allows you to easil
 ## AbstractCommand
 You can create a command by extending the AbstractCommand class and by calling the super() constructor.
 This can be achieved as follows:
-```
+``` java
 public class ExampleCommand extends AbstractCommand {
     public ExampleCommand() {
         super(name: "example");
@@ -39,7 +39,7 @@ public class ExampleCommand extends AbstractCommand {
 ## Sub-Commands
 You can also create sub-commands by extending the SubCommand class and calling the super() constructor.
 This can be achieved as follows:
-```
+``` java
 public class ExampleSubCommand extends SubCommand {
     public ExampleSubCommand() {
         super(name: "sub", permission: "example.subcommand.permission");
@@ -54,6 +54,6 @@ public class ExampleSubCommand extends SubCommand {
 ## Registering the commands
 After we have created our command, we have to register it. This can be achieved by creating an instance of our new command and calling the register() method.
 This can be achieved as follows: 
-`new ExampleCommand().register();`
+` java new ExampleCommand().register();`
 
 I would also recommend creating a CommandManager class which contains methods to register commands, this will help keep your code base clean and manageable. You could also automatically register commands by using reflection, which can be achieved by scanning a package for classes extending  AbstractCommand and creating a new instance of them.
