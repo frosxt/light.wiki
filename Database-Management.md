@@ -22,6 +22,7 @@ public class ExampleDatabaseHandler implements IDatabase {
     public boolean isConnected() {
         // Check if the database is connected logic
     }
+}
 ```
 
 ## Connecting to a Mongo Database
@@ -32,6 +33,7 @@ public class ExampleMongoDatabase extends MongoDatabaseHandler {
     public ExampleMongoDatabase() {
         super(hostname, port, username, password, databaseName, sslEnabled);
     }
+}
 ```
 
 ## Connecting to a MySQL Database
@@ -42,6 +44,7 @@ public class ExampleSQLDatabase extends SQLDatabaseHandler {
     public ExampleSQLDatabase() {
         super(hostname, port, username, password, databaseName);
     }
+}
 ```
 
 # Extra information
