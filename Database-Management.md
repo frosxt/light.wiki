@@ -1,6 +1,6 @@
 light currently supports MySQL and MongoDB management. The functionality allows you to connect to a database, using the appropriate parameters, and it also allows you to disconnect from a database securely.
 
-The Database Handler classes implement `IDatabase` and `IHandler`. The `IDatabase` interface provides basic methods for database handling, which the inheritor classes utilise. The `IHandler` interface provides methods for loading and unloading the handler and allows the database handlers to be stored in a `HandlerManager` to be accessed easily. For more information on `IHandler`s, please see the appropriate wiki section.
+The Database Handler classes implement `IDatabase` and `IHandler`. The `IDatabase` interface provides basic methods for database handling, which the inheritor classes utilise. The `IHandler` interface provides methods for loading and unloading the handler and allows the database handlers to be stored in a `HandlerManager` to be accessed easily. For more information on `IHandler`, please see the appropriate wiki section.
 
 ## Creating your own database handler
 You can create your own database handler by creating a class which extends the `IDatabase` interface.
