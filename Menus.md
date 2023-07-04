@@ -1,4 +1,4 @@
-light supports normal menus and paginated Menus. This means that you can make a menu for players to view and interact with that have one page, or support unlimited pages. This API is heavily based on NoSequel's menu API, see README for more details.
+light supports normal menus and paginated Menus. This means that you can make a menu for players to view and interact with that have one page, or support unlimited pages. This is heavily based on NoSequel's menu API, see README for more details.
 
 # Paginated Menus
 You can create a paginated menu by extending the `PaginatedMenu` class and calling the super() constructor as well as overriding the setup() method.
