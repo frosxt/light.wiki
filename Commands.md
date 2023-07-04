@@ -54,6 +54,6 @@ public class ExampleSubCommand extends SubCommand {
 ## Registering the commands
 After we have created our command, we have to register it. This can be achieved by creating an instance of our new command and calling the register() method.
 This can be achieved as follows:
-`new ExampleCommand().register();`
+```new ExampleCommand().register();```
 
 I would also recommend creating a CommandManager class which contains methods to register commands, this will help keep your code base clean and manageable. You could also automatically register commands by using reflection, which can be achieved by scanning a package for classes extending  AbstractCommand and creating a new instance of them.
