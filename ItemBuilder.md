@@ -15,7 +15,7 @@ The lore of the item can be set using two methods:
 * ItemBuilder#setLore(String... lore)
 * ItemBuilder#setLore(List<String> lore)
 
-### Example usage
+### Example Usage
 
 ``` java
 ItemBuilder itemBuilder = new ItemBuilder(Material.DIAMOND_SWORD);
