@@ -10,7 +10,7 @@ You can add placeholders using two methods:
 * `placeholderBuilder.addPlaceholders(Map<String, String> placeholders)`
 
 ## Example
-```
+``` java
 Map<String, String> placeholders = new HashMap<>();
 map.put("%name%", "frosxt")
 
