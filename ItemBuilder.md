@@ -2,15 +2,20 @@ ItemBuilder allows you to create ItemStack objects with edited ItemMeta, such as
 
 ItemBuilder is really simple to use and can reduce the code needed to make an ItemStack with custom ItemMeta, thus increasing the readability of your code.
 
-## How do I use it?
+## Creating an instance
 
 All you need to do is create a new ItemBuilder object using its constructor. This can be achieved by parsing an already-existing ItemStack to the constructor or a Material.
+This can be down as follows:
+``` java
+ItemBuilder itemBuilder = new ItemBuilder(itemStack);
+```
+### Setting the lore
 
 The lore of the item can be set using two methods:
 * ItemBuilder#setLore(String... lore)
 * ItemBuilder#setLore(List<String> lore)
 
-
+### Example usage
 
 ``` java
 ItemBuilder itemBuilder = new ItemBuilder(Material.DIAMOND_SWORD);
