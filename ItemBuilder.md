@@ -12,7 +12,7 @@ The lore of the item can be set using two methods:
 
 
 
-```
+``` java
 ItemBuilder itemBuilder = new ItemBuilder(Material.DIAMOND_SWORD);
 itemBuilder.setName("&e&lDIAMOND SWORD");
 itemBuilder.setLore(" ", "&7This is a diamond sword!");
