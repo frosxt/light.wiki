@@ -22,7 +22,7 @@ System.out.println(placeholderBuilder.parse("Name: %name%"));
 System.out.println(placeholderBuilder.parse("Language: %language%"));
 ```
 
-The following code would output
+The following code would be output:
 ```
 Name: frosxt
 Language: Java
