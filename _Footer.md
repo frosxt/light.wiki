@@ -1,0 +1,1 @@
+[Home](https://github.com/frosxt/light/wiki) | [About](https://github.com/frosxt/light) | License information can be found [here](https://github.com/frosxt/light/blob/master/LICENSE.md)
