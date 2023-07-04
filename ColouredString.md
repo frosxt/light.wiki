@@ -2,5 +2,5 @@ ColouredString converts a String containing colour codes to a String with colour
 
 ## How do I use it?
 ```
-player.sendMessage(new ColouredString("&e&lThis is a coloured string!"));
+player.sendMessage(new ColouredString("&e&lThis is a coloured string!").toString());
 ```
