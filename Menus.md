@@ -51,11 +51,15 @@ public class ExampleMenu extends Menu {
 # Opening a menu
 You can open a menu for a player by creating a new instance of your menu class and calling the `updateMenu()` method.
 This can be done as follows:
-`new TagPaginatedMenu(player).updateMenu();`
+```java
+new TagPaginatedMenu(player).updateMenu();
+```
 
 # Registering menu handler
 You need to register the menu handler on plugin-startup for menus to function properly. This can be achieved by creating a new MenuHandler instance, like such:
-```new MenuHandler(JavaPlugin);```
+``` java
+new MenuHandler(JavaPlugin);
+```
 
 # Configuring menu pagination
 You can configure the navigation buttons used for paginated menus with the following methods:
