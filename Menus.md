@@ -18,8 +18,8 @@ public class ExamplePaginatedMenu extends PagiantedMenu {
         
         for (int i = 0; i < 27; i++) {
             setButton(i, new Button(new ItemBuilder(Material.DIAMOND_SWORD).build())
-                    .setDisplayName("&eSlot: " + i);
-                    .setClickAction(event -> event.setCancelled(true));
+                    .setDisplayName("&eSlot: " + i)
+                    .setClickAction(event -> event.setCancelled(true)));
         }
     }
 }
@@ -43,8 +43,8 @@ public class ExampleMenu extends Menu {
         addFiller(FillingType.BORDER);
 
         setButton(5, new Button(new ItemBuilder(Material.DIAMOND_SWORD).build())
-                    .setDisplayName("&eExample Item");
-                    .setClickAction(event -> event.setCancelled(true));
+                    .setDisplayName("&eExample Item")
+                    .setClickAction(event -> event.setCancelled(true)));
     }
 }
 ```
